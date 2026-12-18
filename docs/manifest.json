@@ -1,11 +1,12 @@
 {
-  "version": 2,
-  "texts_url": "docs/texts_v2.json.gz",
-  "ui_url": "docs/2-ui_v2.zip",
-  "sha256": "ed04cff37c02012c64f817e48bc3e6ea4ffcb3ba39e7da31c02a04bedc7964f8",
-  "size": 13712,
-  "texts_sha256": "ed04cff37c02012c64f817e48bc3e6ea4ffcb3ba39e7da31c02a04bedc7964f8",
-  "texts_size": 13712,
-  "ui_sha256": "8b64ec8f2f85bcb119669e2f80ce6d7e39feb495158c98c7e2e3c1c9953912f7",
-  "ui_size": 13716
+  "version": 3,
+  "texts_url": "docs/texts_v3.json.gz",
+  "ui_url": "docs/3-ui_v3.zip",
+  "sha256": "9a948997eb0e775c54d08dff9dace9016f3187c8c03d401a849cda2ff01ccf73",
+  "size": 1381907,
+  "texts_sha256": "9a948997eb0e775c54d08dff9dace9016f3187c8c03d401a849cda2ff01ccf73",
+  "texts_size": 1381907,
+  "ui_sha256": "7db27fcd689779a7a56091daaf1d3430f06927ae5e56b1c31c3b8b8fd0285a59",
+  "ui_size": 26172,
+  "notes": "نسخة 20.41: كل الأفكار جوه التطبيق وزراير تحديث GitHub"
 }
