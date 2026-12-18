@@ -1,14 +1,14 @@
 {
  "app": "noor-iman",
  "format": "noor-v2",
- "version": 1,
- "texts_url": "texts_v1.zip",
- "texts_size": 415713,
- "texts_sha256": "d97e5e74796974c30b4d8daccede0a918d059e9711f2f4dafa69022eea867cc1",
- "ui_url": "ui_v1.zip",
+ "version": 2,
+ "texts_url": "texts_v2.zip",
+ "texts_size": 790582,
+ "texts_sha256": "c18884e83391f9e0d4eb109ee799cb783561586a02e2ac260ebefd5dc7fede27",
+ "ui_url": "ui_v2.zip",
  "ui_size": 13781,
  "ui_sha256": "9e45e77ab3ed114314dcd0d24ed5089a0bd437abe8cee4c331fe527b23b87f12",
- "sha256": "d97e5e74796974c30b4d8daccede0a918d059e9711f2f4dafa69022eea867cc1",
- "size": 415713,
+ "sha256": "c18884e83391f9e0d4eb109ee799cb783561586a02e2ac260ebefd5dc7fede27",
+ "size": 790582,
  "notes": "حزمة ١ — محتوى المكتبة (٤٣١٣ كارت) + الموضوع القرآني (٣١٤) + أدعية القرآن (٦٨) + ستايل الواجهة."
 }
