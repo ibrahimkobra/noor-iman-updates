@@ -1,12 +1,12 @@
 {
-  "version": 4,
-  "texts_url": "docs/texts_v4.json.gz",
-  "ui_url": "docs/4-ui_v4.zip",
-  "sha256": "9083629ba94e2df3a18dacae60884f67aa316278dc1f88b9a402a964312e37e7",
-  "size": 1404596,
-  "texts_sha256": "9083629ba94e2df3a18dacae60884f67aa316278dc1f88b9a402a964312e37e7",
-  "texts_size": 1404596,
-  "ui_sha256": "58418fae22b139c396b5afe52c15c5a9620ced022658732d9534bcd52d71ee92",
-  "ui_size": 26308,
-  "notes": "نسخة 20.44: 17,132 فكرة جوه التطبيق وحارس يمنع تنزيل نسخة أقدم"
+  "version": 5,
+  "texts_url": "docs/texts_v5.json.gz",
+  "ui_url": "docs/5-ui_v5.zip",
+  "sha256": "d360a2eac4987ce365d4c67d85242076212ed6fd399511d74a0240b85a14f280",
+  "size": 2335520,
+  "texts_sha256": "d360a2eac4987ce365d4c67d85242076212ed6fd399511d74a0240b85a14f280",
+  "texts_size": 2335520,
+  "ui_sha256": "c68e9d33fa17b9011648ae85a5c4eee17044a0eb26b03fb2099d819b3a8b4b4b",
+  "ui_size": 19672,
+  "notes": "نسخة 20.53: سيرة وقاموس ومجموعات وخط زمني وحديث النبي بتفاصيله"
 }
