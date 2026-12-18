@@ -1,12 +1,12 @@
 {
-  "version": 3,
-  "texts_url": "docs/texts_v3.json.gz",
-  "ui_url": "docs/3-ui_v3.zip",
-  "sha256": "9a948997eb0e775c54d08dff9dace9016f3187c8c03d401a849cda2ff01ccf73",
-  "size": 1381907,
-  "texts_sha256": "9a948997eb0e775c54d08dff9dace9016f3187c8c03d401a849cda2ff01ccf73",
-  "texts_size": 1381907,
-  "ui_sha256": "7db27fcd689779a7a56091daaf1d3430f06927ae5e56b1c31c3b8b8fd0285a59",
-  "ui_size": 26172,
-  "notes": "نسخة 20.41: كل الأفكار جوه التطبيق وزراير تحديث GitHub"
+  "version": 4,
+  "texts_url": "docs/texts_v4.json.gz",
+  "ui_url": "docs/4-ui_v4.zip",
+  "sha256": "9083629ba94e2df3a18dacae60884f67aa316278dc1f88b9a402a964312e37e7",
+  "size": 1404596,
+  "texts_sha256": "9083629ba94e2df3a18dacae60884f67aa316278dc1f88b9a402a964312e37e7",
+  "texts_size": 1404596,
+  "ui_sha256": "58418fae22b139c396b5afe52c15c5a9620ced022658732d9534bcd52d71ee92",
+  "ui_size": 26308,
+  "notes": "نسخة 20.44: 17,132 فكرة جوه التطبيق وحارس يمنع تنزيل نسخة أقدم"
 }
