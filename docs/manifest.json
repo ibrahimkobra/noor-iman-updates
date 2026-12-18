@@ -1,12 +1,12 @@
 {
-  "version": 5,
-  "texts_url": "docs/texts_v5.json.gz",
-  "ui_url": "docs/5-ui_v5.zip",
-  "sha256": "d360a2eac4987ce365d4c67d85242076212ed6fd399511d74a0240b85a14f280",
-  "size": 2335520,
-  "texts_sha256": "d360a2eac4987ce365d4c67d85242076212ed6fd399511d74a0240b85a14f280",
-  "texts_size": 2335520,
-  "ui_sha256": "c68e9d33fa17b9011648ae85a5c4eee17044a0eb26b03fb2099d819b3a8b4b4b",
-  "ui_size": 19672,
-  "notes": "نسخة 20.53: سيرة وقاموس ومجموعات وخط زمني وحديث النبي بتفاصيله"
+  "version": 6,
+  "texts_url": "docs/texts_v6.json.gz",
+  "ui_url": "docs/6-ui_v6.zip",
+  "sha256": "d97115239501f7ef24c4cb62807b7eda95ac7fa30a043d5f2e70c98d460761ea",
+  "size": 93361,
+  "texts_sha256": "d97115239501f7ef24c4cb62807b7eda95ac7fa30a043d5f2e70c98d460761ea",
+  "texts_size": 93361,
+  "ui_sha256": "1d6677162266b0b420d203c3246ca2e07f8025d440f9bb27d7a76d84bcff0bd7",
+  "ui_size": 791901,
+  "notes": "نسخة 20.59: دفعات الإكمال 514 بطاقة وبحث وذكاء وألعاب ومجموعات وشخصي وإصلاح خط — دوس زراري المحتوى والواجهة"
 }
