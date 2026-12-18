@@ -1,12 +1,12 @@
 {
-  "version": 9,
-  "texts_url": "docs/texts_v9.json.gz",
-  "ui_url": "docs/9-ui_v9.zip",
-  "sha256": "ce377c3dd3c93410c1894b36ad5f433f709e58d8aaaeabaa81c6c6a8952cb498",
-  "size": 4504276,
-  "texts_sha256": "ce377c3dd3c93410c1894b36ad5f433f709e58d8aaaeabaa81c6c6a8952cb498",
-  "texts_size": 4504276,
-  "ui_sha256": "ccb60a121be17cb73c77f233d50187eb07cdd17cb88d043bd7ec375d58484e4b",
-  "ui_size": 4884424,
-  "notes": "حزمة 9 لنسخة 20.63: دوس زرار الواجهة وبعده زرار المحتوى عشان كل الجديد ينزل مرة واحدة"
+  "version": 10,
+  "texts_url": "docs/texts_v10.zip",
+  "ui_url": "docs/10-ui_v10.zip",
+  "sha256": "5338f35ae8ba5bd639c64af7dae2cf7f0ea11079d82b7a5f369264acd9deaa10",
+  "size": 4698030,
+  "texts_sha256": "5338f35ae8ba5bd639c64af7dae2cf7f0ea11079d82b7a5f369264acd9deaa10",
+  "texts_size": 4698030,
+  "ui_sha256": "da5a939ccd8b719c279b5b5e81725ccdbe3ea5cd24f7ed95b72237f363ce2112",
+  "ui_size": 4948884,
+  "notes": "حزمة 10 لنسخة 20.63 مع سلاسة للهواتف الضعيفة: دوس زرار الواجهة وبعده زرار المحتوى عشان كل الجديد ينزل مرة واحدة"
 }
