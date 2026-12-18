@@ -1,11 +1,11 @@
 {
-  "version": 1,
-  "texts_url": "docs/texts_v1.json.gz",
-  "ui_url": "docs/1-ui_v1.zip",
-  "sha256": "0dc133ba3a0cf8af345a39149179ccd35be12960f538f3665823d95f20034c67",
-  "size": 102,
-  "texts_sha256": "0dc133ba3a0cf8af345a39149179ccd35be12960f538f3665823d95f20034c67",
-  "texts_size": 102,
-  "ui_sha256": "f05a42aed6515a7b8dc05471ef13b865d2b948e2b1706e35889922447566b5d6",
-  "ui_size": 5224
+  "version": 2,
+  "texts_url": "docs/texts_v2.json.gz",
+  "ui_url": "docs/2-ui_v2.zip",
+  "sha256": "ed04cff37c02012c64f817e48bc3e6ea4ffcb3ba39e7da31c02a04bedc7964f8",
+  "size": 13712,
+  "texts_sha256": "ed04cff37c02012c64f817e48bc3e6ea4ffcb3ba39e7da31c02a04bedc7964f8",
+  "texts_size": 13712,
+  "ui_sha256": "8b64ec8f2f85bcb119669e2f80ce6d7e39feb495158c98c7e2e3c1c9953912f7",
+  "ui_size": 13716
 }
