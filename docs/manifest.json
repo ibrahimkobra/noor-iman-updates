@@ -1,12 +1,12 @@
 {
-  "version": 6,
-  "texts_url": "docs/texts_v6.json.gz",
-  "ui_url": "docs/6-ui_v6.zip",
-  "sha256": "d97115239501f7ef24c4cb62807b7eda95ac7fa30a043d5f2e70c98d460761ea",
-  "size": 93361,
-  "texts_sha256": "d97115239501f7ef24c4cb62807b7eda95ac7fa30a043d5f2e70c98d460761ea",
-  "texts_size": 93361,
-  "ui_sha256": "1d6677162266b0b420d203c3246ca2e07f8025d440f9bb27d7a76d84bcff0bd7",
-  "ui_size": 791901,
-  "notes": "نسخة 20.59: دفعات الإكمال 514 بطاقة وبحث وذكاء وألعاب ومجموعات وشخصي وإصلاح خط — دوس زراري المحتوى والواجهة"
+  "version": 9,
+  "texts_url": "docs/texts_v9.json.gz",
+  "ui_url": "docs/9-ui_v9.zip",
+  "sha256": "ce377c3dd3c93410c1894b36ad5f433f709e58d8aaaeabaa81c6c6a8952cb498",
+  "size": 4504276,
+  "texts_sha256": "ce377c3dd3c93410c1894b36ad5f433f709e58d8aaaeabaa81c6c6a8952cb498",
+  "texts_size": 4504276,
+  "ui_sha256": "ccb60a121be17cb73c77f233d50187eb07cdd17cb88d043bd7ec375d58484e4b",
+  "ui_size": 4884424,
+  "notes": "حزمة 9 لنسخة 20.63: دوس زرار الواجهة وبعده زرار المحتوى عشان كل الجديد ينزل مرة واحدة"
 }
