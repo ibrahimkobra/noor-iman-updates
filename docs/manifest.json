@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "texts_url": "docs/texts_v1.json.gz",
+  "ui_url": "docs/1-ui_v1.zip",
+  "sha256": "0dc133ba3a0cf8af345a39149179ccd35be12960f538f3665823d95f20034c67",
+  "size": 102,
+  "texts_sha256": "0dc133ba3a0cf8af345a39149179ccd35be12960f538f3665823d95f20034c67",
+  "texts_size": 102,
+  "ui_sha256": "f05a42aed6515a7b8dc05471ef13b865d2b948e2b1706e35889922447566b5d6",
+  "ui_size": 5224
+}
