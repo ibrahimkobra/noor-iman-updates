@@ -1,12 +1,13 @@
 {
- "version": 14,
- "texts_url": "docs/texts_v14.zip",
- "ui_url": "docs/14-ui_v14.zip",
- "sha256": "093ea3ebc0108b02e937231b993297de94d18c80a60ecd6ad61b43a2b71da35b",
- "size": 110196,
- "texts_sha256": "093ea3ebc0108b02e937231b993297de94d18c80a60ecd6ad61b43a2b71da35b",
- "texts_size": 110196,
- "ui_sha256": "2d580e62b955a7a23548934dadbfeff61a44abba573fce0f421ac1548f8b02b4",
- "ui_size": 85456,
- "notes": "حزمة 14 لنسخة 20.70: مواضيع لكل الأحاديث، سير شخصيات حقيقية بدل القوالب، ولوحات الوضوء والصلاة بالصور. دوس زرار الواجهة وبعده زرار المحتوى."
+ "version": 15,
+ "cumulative": true,
+ "texts_url": "docs/texts_v15.zip",
+ "ui_url": "docs/15-ui_v15.zip",
+ "sha256": "8938ddefb6baede5596224359ff07520b0d61e90f8cafefc3fadd1b3e7821d1e",
+ "size": 151656,
+ "texts_sha256": "8938ddefb6baede5596224359ff07520b0d61e90f8cafefc3fadd1b3e7821d1e",
+ "texts_size": 151656,
+ "ui_sha256": "ed22ccb10e832c76cf3c2a93252dcde6796d962496d112e321aaf9dfbc025621",
+ "ui_size": 127292,
+ "notes": "حزمة 15 لنسخة 20.71: قاموس العامية بقى بيحمّل من الشاردات، الذكاء الأوفلاين بقى يجاوب من القاموس والمجموعات، 273 حدث خط زمني موسع ظهروا، و3596 فكرة مكتوبة رجعت. دوس زرار الواجهة وبعده زرار المحتوى."
 }
