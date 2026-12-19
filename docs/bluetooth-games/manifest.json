@@ -1,0 +1,14 @@
+{
+  "content": {
+    "version": 2,
+    "url": "docs/bluetooth-games/content_v2.json",
+    "sha256": "e6192c23266abffcb4acbdf02048d7fad6764998e11c26bc02a2a952f1602635",
+    "size": 183906
+  },
+  "ui": {
+    "version": 2,
+    "url": "docs/bluetooth-games/ui_v2.json",
+    "sha256": "3b9f97dfdc641d6d285b0b1a73819d2a3287319ba4c0fd2fc515e2372c7797b7",
+    "size": 39552
+  }
+}
