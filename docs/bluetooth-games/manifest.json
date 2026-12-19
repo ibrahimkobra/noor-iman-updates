@@ -1,14 +1,14 @@
 {
  "content": {
-  "version": 4,
-  "url": "docs/bluetooth-games/content_v3.json",
-  "sha256": "3bb7e3cca9bc860b36034aadcd790d226ce0c6ef2084f83d2b1e652e98843767",
-  "size": 210560
+  "version": 5,
+  "url": "docs/bluetooth-games/content_v5.json",
+  "sha256": "9354fb048652e6ae78e21171f2c583cb27cd9c0df357c962b17d254ba16988f0",
+  "size": 210546
  },
  "ui": {
-  "version": 4,
-  "url": "docs/bluetooth-games/ui_v3.json",
-  "sha256": "7fd78adb634d20b7f561f874a04afb4f3b2d1c5a5aa66c47be99aacea026e1e6",
-  "size": 40606
+  "version": 5,
+  "url": "docs/bluetooth-games/ui_v5.json",
+  "sha256": "da6854395c26d99e9fab66fb37df6949a594f29896feba6f869d0a39279302ea",
+  "size": 40592
  }
 }
