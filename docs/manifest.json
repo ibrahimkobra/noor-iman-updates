@@ -1,13 +1,13 @@
 {
- "version": 15,
+ "version": 16,
  "cumulative": true,
- "texts_url": "docs/texts_v15.zip",
- "ui_url": "docs/15-ui_v15.zip",
- "sha256": "8938ddefb6baede5596224359ff07520b0d61e90f8cafefc3fadd1b3e7821d1e",
- "size": 151656,
- "texts_sha256": "8938ddefb6baede5596224359ff07520b0d61e90f8cafefc3fadd1b3e7821d1e",
- "texts_size": 151656,
- "ui_sha256": "ed22ccb10e832c76cf3c2a93252dcde6796d962496d112e321aaf9dfbc025621",
- "ui_size": 127292,
- "notes": "حزمة 15 لنسخة 20.71: قاموس العامية بقى بيحمّل من الشاردات، الذكاء الأوفلاين بقى يجاوب من القاموس والمجموعات، 273 حدث خط زمني موسع ظهروا، و3596 فكرة مكتوبة رجعت. دوس زرار الواجهة وبعده زرار المحتوى."
+ "texts_url": "docs/texts_v16.zip",
+ "ui_url": "docs/16-ui_v16.zip",
+ "sha256": "a2eada390ed0e5b24905af9cb32a3757fdc46029fcab6290af68e805171d5f69",
+ "size": 154376,
+ "texts_sha256": "a2eada390ed0e5b24905af9cb32a3757fdc46029fcab6290af68e805171d5f69",
+ "texts_size": 154376,
+ "ui_sha256": "9c683429f3e61b650dbd464dbbf6bcab38822884d361c577df8a75b2b0f44f86",
+ "ui_size": 133876,
+ "notes": "حزمة 16 لنسخة 20.72: شاشات المجموعات والقاموس بتفتح صح حتى لو اتفتحت بدري قبل اكتمال التحميل، وتحميل القاموس والمجموعات بيحاول تاني لو جزء فشل مرة. دوس زرار الواجهة وبعده زرار المحتوى."
 }
